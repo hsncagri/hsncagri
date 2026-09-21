@@ -1,23 +1,16 @@
-### Hi there, I'm Hasan Çağrı! 👋
+# Merhaba, Ben Hasan Çağrı Satılmış! 👋
 
-I'm a **Computer Engineering** student at **Pamukkale University**, passionate about understanding the bridge between hardware and software. 🚀
-
-- 🔭 I’m currently working on improving my skills in **C Programming** and **Algorithms**.
-- 🌱 I’m currently learning **Data Structures** and **System Architecture**.
-- 🎮 Fun fact: I developed a 2D game using **Raylib** & **C**! (Check my repositories)
-
----
-
-### 🛠️ Languages and Tools
-<p align="left"> 
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/> 
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/> 
-</p>
-
----
+Şu anda **Pamukkale Üniversitesi'nde Bilgisayar Mühendisliği** öğrencisiyim.
 
 ### 📫 Connect with Me
 <a href="https://www.linkedin.com/in/hasan-çağrı-satılmış-4a7459320/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://www.instagram.com/hsn.cagri/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="mailto:hsncagri037@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
