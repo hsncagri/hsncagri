@@ -1,8 +1,4 @@
-<h1 align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Merhaba,+Ben+Hasan+%C3%87a%C4%9Fr%C4%B1+Sat%C4%B1lm%C4%B1%C5%9F!+%F0%9F%91%8B&center=false&size=28&duration=3600&pause=500&color=2F93FF&width=600">
-  </a>
-</h1>
+# Merhaba, Ben Hasan Çağrı Satılmış! 👋
 
 <p align="left">
   <strong>I'm a 2nd-year Computer Engineering student at Pamukkale University, passionate about learning new things.</strong>
